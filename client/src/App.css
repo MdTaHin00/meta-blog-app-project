@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  /* --color-  -> default code */
+  /*  -por code color name  (primary) color name */
+  --color-primary: #181A2A;
+  --color-secondary: #4B6BFB;
+  --color-accent: #E8E8EA
+}
+
+.dark{
+  @apply bg-gray-900 text-white
+}
